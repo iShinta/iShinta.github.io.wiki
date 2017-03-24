@@ -2,7 +2,14 @@
 Contributors: Minh-Tuan Ho, Lucy Liu, Christopher Boyd, Minh-Tri Ho, Sheena Wang
 
 # Introduction
-Our project team has created a website application to emulate IMDB by tracking data about a topic. The topic we decided to model is video games and the three pillars are title, platform and publisher. By using the website, users can hope to gain more knowledge about their favorite video game titles. 
+Our project team has created a website application to emulate IMDB by tracking data about a topic. The topic we decided to model is video games, and the three pillars are 
+  
+*title  
+*platform  
+*publisher   
+  
+By using the website, users can hope to gain more knowledge about their favorite video game titles.  
+
 The website pages include a splash page, an about me page, games page, platforms page, publisher’s page and individual pages that comprise the three categories. The website utilizes our team’s knowledge of HTML, CSS, and Javascript and incorporates additional APIs from Google Maps and Twitter. For now, the database will have its instances coded into the website’s html files. However, in future projects, our team will create a back end that will house our data.
 
 ## Use Cases Diagram
