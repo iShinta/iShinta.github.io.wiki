@@ -1,5 +1,8 @@
+***
 # **Project #3: IDB1**
 Contributors: Minh-Tuan Ho, Lucy Liu, Christopher Boyd, Minh-Tri Ho, Sheena Wang
+
+***
 
 # Introduction
 Our project team has created a website application to emulate IMDB by tracking data about a topic. The topic we decided to model is video games and the three pillars are title, platform and publisher. By using the website, users can hope to gain more knowledge about their favorite video game titles. 
@@ -11,6 +14,7 @@ The website pages include a splash page, an about me page, games page, platforms
 
 Users will be directed to the home page of the website where they will be welcomed and have a navigation bar to select from the various types of data our website contains. On the about page, the user will find information about our team. On each of the data type pages, the users will see a list of data of that type. Each cell will link to that instance’s specific information page which will contain all the data on that particular instance. Users can gain valuable knowledge information about various game titles, publishers and platforms. Each game title, publisher and platform will have various attributes associated with it. For example, the attributes for each game are the platform, year of release, genre and publisher. Additionally, each game, publisher and platform will have additional information such as images, videos, maps or a Twitter feed on its individual page. For example, for each game there are pictures and videos of the game play. 
 
+***
 # CSS Design
 ## Overview
 Our goal for the design was to have a minimal yet appealing look. We included many monotone colors such as black, white and grey, and one emphasis color #f05f40. The team decided to use the Bootstrap framework to create visually appealing web pages in less time. Different elements of the page were placed into different div elements, with varying classes, usually containing the word “container”,  to become more manipulable. Below we will go into more detail about the CSS elements of each page. 
@@ -29,6 +33,7 @@ Unique to the Publishers page, are the map and the twitter feed. The map is a co
   
 Unique to the Games page, are the modals. These are typically hidden, but when an image is clicked, the modals will appear. The click triggers a call to the openModal() javascript function which applies the clicked image’s source to the modal as well as set the modal to display. To exit, a click on the  “×” will trigger a script that sets the moda’s display to hidden.  
 
+***
 # Tools
 ## Slack
 The team used slack as the primary source of communication. It was used to notify other team members of any changes to the repository and when to pull changes to ensure that each team member had the latest version of the files. Many team members also asked questions on Slack, which were promptly answered by other group members or were provided with resources to assist them with their question.  
@@ -50,6 +55,7 @@ The Twitter Widget displays the Twitter feed of a handle, keyword or group of us
 ## Hosting
 Namecheap provides URLs. Using a personalized URL makes it easier and more professional to advertise the webpage. A free domain name was provided by Namecheap for Education. The website is hosted on Github Pages. We use that URL to redirect the user to the Github Pages.  
 
+***
 # Figures
 Figure 1: JSFiddle Example
 ![](http://i38.photobucket.com/albums/e131/lucyliu546/fiddle1_zpsswrdlkeb.jpg)
