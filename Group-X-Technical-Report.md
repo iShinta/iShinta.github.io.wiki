@@ -7,9 +7,9 @@ Contributors: Minh-Tuan Ho, Lucy Liu, Christopher Boyd, Minh-Tri Ho, Sheena Wang
 # Introduction
 Our project team has created a website application to emulate IMDB by tracking data about a topic. The topic we decided to model is video games, and the three pillars are 
   
-*title  
-*platform  
-*publisher   
+* title  
+* platform  
+* publisher   
   
 By using the website, users can hope to gain more knowledge about their favorite video game titles.  
 
@@ -24,21 +24,21 @@ Users will be directed to the home page of the website where they will be welcom
 ***
 # CSS Design
 ## Overview
-Our goal for the design was to have a minimal yet appealing look. We included many monotone colors such as black, white and grey, and one emphasis color #f05f40. The team decided to use the Bootstrap framework to create visually appealing web pages in less time. Different elements of the page were placed into different div elements, with varying classes, usually containing the word “container”,  to become more manipulable. Below we will go into more detail about the CSS elements of each page. 
+Our goal for the design was to have a minimal yet appealing look. We included many monotone colors such as black, white and grey, and one emphasis color #f05f40. The team decided to use the Bootstrap framework to create visually appealing web pages in less time. Different elements of the page were placed into different div elements, with varying classes, usually containing the word “container”, to become more manipulable. Below we will go into more detail about the CSS elements of each page. 
 ## Splash 
 The header at the top of the page was made using Bootstrap’s built-in navbar class to provide navigation to other parts of the site. Three columns were created using grid system to create equal spacing and a uniform look for the three pillars. The columns also included buttons (.btn) that provided users additional navigation options.  
 ## About
 Each team member’s heading, information and picture were placed into a div class named “member” to create the side-by-side flow using the inline-block property for display. The border-radius property is used to create the round images for each team member.  
 ## Main Games/Platforms/Publishers 
-These pages follow a similar theme: Banner and navigation at the top, header midway through, a table for the main section, and a footer at the bottom. The header is a custom navigation bar: it is an inline, no decoration, unordered list. The banner is an image created by iShinta (Min-Tri) and found in the images directory. The main body is placed in a div with an id of “body” to separate it from the others. Within the main body, the tables were designed using Bootstrap’s built-in table designs for ease of use; they’re scalable. The footer is contained in a footer block with nothing special about it.
+These pages follow a similar theme: (1) Header: banner and navigation, (2) Body: header and table, and (3) Footer. In the header section, the banner is an image created by iShinta (Min-Tri) and found in the images directory. The navigation is a custom nav called "navlist" which contains an inline ul with the page links. Within the main body, the tables were designed using Bootstrap’s built-in table designs for ease of use and scalability. In the footer section, the project information is contained in a custom footer block.  
 ## Detailed Games/Platforms/Publishers
-These pages followed a similar theme to the Main Games/Platforms/Publishers: Banner and navigation at top, body containing data below, and a footer. Both the banner/navigation and the footer are the same as the Main Games/Platforms/Publishers, while the content of the body differ between each page.  
+These pages followed a theme similar to the Main Games/Platforms/Publishers pages: (1) Header: banner and navigation, (2) Body: info, photos, data, and (3) Footer. The header and body sections are exactly the same as the previously mentioned pages, while the content of the body differs slightly.  
   
-In each of the Detailed Games/Platforms/Publishers pages, the body is contained in a div class named “container” that is built-in to Bootstrap. It provides dynamic margins and padding. Within the div class “container” are 3 separate div classes named “row” that are also built-in to Bootstrap. These allow for the flexible grid-like stacking of content. The row containing information/data contains a datalist class named “dl-horizontal” which is built-in to Bootstrap. I creates a nice looking dl where the dt and the dd are on the same line. The row containing images have another div class named “picture-container”, a custom class that provides the base for centering 1+ images within a wide area. Similarly the div containing videos are structured the same way.  
+The body section's layout was created using the Bootstrap grid system for speed and scalability. The entire body is wrapped in a div class called "container" that ajusted the content margins. Within the container, we used div classes called "rows" to designate stacking of information. The different rows were seperated with a horizontal rule (<hr>) to show thematic breaks of information. Most pages also contain images, which are wrapped in a custom div class called "picture-container" that center the images on screen. Some images are also wrapped in another custom div class called "circle-container" that centers, resizes, and trims the images to a circle. Most pages also contain videos, which are also wrapped in the "picture-container" to center the video on screen.
   
-Unique to the Publishers page, are the map and the twitter feed. The map is a combination of script and the API provided by Google, while the twitter feed is the an widget provided by Twitter.  
+Unique to the Detailed Games pages are the modals. When clicking on an image the modal will display as a block with an enlarged image. Clicking on the "×" will set the modal to hidden. (See javascript explanation below.)  
   
-Unique to the Games page, are the modals. These are typically hidden, but when an image is clicked, the modals will appear. The click triggers a call to the openModal() javascript function which applies the clicked image’s source to the modal as well as set the modal to display. To exit, a click on the  “×” will trigger a script that sets the moda’s display to hidden.  
+Unique to the Detailed Publishers pages are the Google map and the Twitter feed. Bootstrap was used to align these horizontally and vertically. (See javascript explanation below.)  
 
 ***
 # Tools
