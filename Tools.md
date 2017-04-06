@@ -17,7 +17,7 @@ JSFiddle is a free online application that allows a user to test CSS, HTML and J
 The Google Maps API allows users to display maps on a web page. The team incorporated the API into the individual publisher pages for Nintendo, Microsoft Game Studios and Take 2 Interactive to show users the location of each company's headquarters.   
 ## Twitter Widget
 The Twitter Widget displays the Twitter feed of a handle, keyword or group of users. The Twitter Widget is used on each individual publisher’s page to show their company's’ Twitter feed. In the case of Take 2 Interactive, the feeds for its subsidiaries, Rockstar Games and 2K, are shown because Take 2 Interactive does not employ its own Twitter feed.   
-## Hosting
+## Namecheap
 Namecheap provides URLs. Using a personalized URL makes it easier and more professional to advertise the webpage. A free domain name was provided by Namecheap for Education. The website is hosted on Github Pages. We use that URL to redirect the user to the Github Pages.  
 
 ***
