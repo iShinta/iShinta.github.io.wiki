@@ -19,5 +19,7 @@ The Google Maps API allows users to display maps on a web page. The team incorpo
 The Twitter Widget displays the Twitter feed of a handle, keyword or group of users. The Twitter Widget is used on each individual publisher’s page to show their company's’ Twitter feed. In the case of Take 2 Interactive, the feeds for its subsidiaries, Rockstar Games and 2K, are shown because Take 2 Interactive does not employ its own Twitter feed.   
 ## Namecheap
 Namecheap provides URLs. Using a personalized URL makes it easier and more professional to advertise the webpage. A free domain name was provided by Namecheap for Education. The website is hosted on Github Pages. We use that URL to redirect the user to the Github Pages.  
+## DataTables
+DataTables is a jQuery library that provides search, sort and pagination functionality to existing tables. The DataTable's plug-in is used on the tables for the main Game, Publisher and Platform pages to allow users to sort and search easily. 
 
 ***
