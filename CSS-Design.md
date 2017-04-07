@@ -7,7 +7,12 @@ The header at the top of the page was made using Bootstrap’s built-in navbar c
 ## About
 Each team member’s heading, information and picture were placed into a div class named “member” to create the side-by-side flow using the inline-block property for display. The border-radius property is used to create the round images for each team member.  
 ## Main Games/Platforms/Publishers 
-These pages follow a similar theme: (1) Header: banner and navigation, (2) Body: header and table, and (3) Footer. In the header section, the banner is an image created by iShinta (Minh-Tri) and found in the images directory. The navigation is a custom nav called "navlist" which contains an inline ul with the page links. Within the main body, the tables were designed using Bootstrap’s built-in table designs for ease of use and scalability. In the footer section, the project information is contained in a custom footer block.  
+These pages follow a similar theme: (1) Header: banner and navigation, (2) Body: header and table, and (3) Footer. In the header section, the banner is an image created by iShinta (Minh-Tri) and found in the images directory. The navigation is a custom nav called "navlist" which contains an inline ul with the page links. 
+
+Within the main body, the tables were designed using Bootstrap’s built-in table designs for ease of use and scalability. The sort icon ![](http://i38.photobucket.com/albums/e131/lucyliu546/sorticonactual_zps3bvkjhpd.jpg) is added next to each table column using Font Awesome, a font toolkit for CSS. The DataTable plug-in is integrated with Bootstrap to provide visually appealing buttons and layout. 
+
+In the footer section, the project information is contained in a custom footer block.  
+
 ## Detailed Games/Platforms/Publishers
 These pages followed a theme similar to the Main Games/Platforms/Publishers pages: (1) Header: banner and navigation, (2) Body: info, photos, data, and (3) Footer. The header and body sections are exactly the same as the previously mentioned pages, while the content of the body differs slightly.  
   
