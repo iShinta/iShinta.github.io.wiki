@@ -18,8 +18,8 @@ These pages followed a theme similar to the Main Games/Platforms/Publishers page
   
 The body section's layout was created using the Bootstrap grid system for speed and scalability. The entire body is wrapped in a div class called "container" that adjusted the content margins. Within the container, we used div classes called "rows" to designate stacking of information. The different rows were separated with a horizontal rule (`<hr>`) to show thematic breaks of information. Most pages also contain images, which are wrapped in a custom div class called "picture-container" that center the images on screen. Some images are also wrapped in another custom div class called "circle-container" that centers, resizes, and trims the images to a circle. Most pages also contain videos, which are also wrapped in the "picture-container" to center the video on screen.
   
-Unique to the detailed Games pages are the modals. When clicking on an image the modal will display as a block with an enlarged image. Clicking on the "×" will set the modal to hidden. (See javascript explanation below.)  
+Unique to the detailed Games pages are the modals. When clicking on an image the modal will display as a block with an enlarged image. Clicking on the "×" will set the modal to hidden. ([See javascript explanation below](https://github.com/iShinta/iShinta.github.io/wiki/JavaScript))  
   
-Unique to the detailed Publishers pages are the Google map and the Twitter feed. Bootstrap was used to align these horizontally and vertically. (See javascript explanation below.)  
+Unique to the detailed Publishers pages are the Google map and the Twitter feed. Bootstrap was used to align these horizontally and vertically. ([See javascript explanation](https://github.com/iShinta/iShinta.github.io/wiki/JavaScript))  
 
 ***
